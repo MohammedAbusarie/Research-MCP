@@ -1,0 +1,11 @@
+{
+  "name": "research-mcp",
+  "version": "0.1.0",
+  "description": "Q1 academic research paper discovery, EKB/Scopus session harvesting, and context-safe PDF-to-agentic-format parsing.",
+  "skills": [
+    "skills/q1-literature-search",
+    "skills/smart-paper-reading",
+    "skills/ekb-scopus-harvest"
+  ],
+  "mcpConfig": "mcp_config.json"
+}

@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data, sessions, downloaded/parsed papers, and probe outputs
+data/
+
+# Network traces & logs
+*.har
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db

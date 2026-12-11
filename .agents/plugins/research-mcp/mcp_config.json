@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "research-hub": {
+      "command": "C:\\Projects\\Research-MCP\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "mcp_servers.research_hub.server"],
+      "env": {
+        "PYTHONPATH": "C:\\Projects\\Research-MCP"
+      }
+    },
+    "paper-search": {
+      "command": "uv",
+      "args": [
+        "tool",
+        "run",
+        "--with",
+        "mcp<2",
+        "--from",
+        "paper-search-mcp",
+        "python",
+        "-m",
+        "paper_search_mcp.server"
+      ]
+    },
+    "arxiv": {
+      "command": "uv",
+      "args": [
+        "tool",
+        "run",
+        "--from",
+        "arxiv-mcp-server",
+        "python",
+        "-m",
+        "arxiv_mcp_server",
+        "--storage-path",
+        "C:\\Projects\\Research-MCP\\data\\papers\\arxiv"
+      ]
+    },
+    "openalex": {
+      "command": "npx.cmd",
+      "args": ["-y", "openalex-mcp-server"]
+    }
+  }
+}
